@@ -486,11 +486,12 @@ Il tracker si apre in **esclusiva**: prima di lanciare `calibrate`, il
 programma deve fermare il proprio `tobii4c run` e, se attivo, il servizio
 `tobii4c.service`.
 
-Programmi che usano già il driver in questo modo: **Kite**, una tastiera a
-sguardo per la comunicazione aumentativa e alternativa (legge l'UDP e lancia
-`calibrate`), e **tobii-ws** del progetto Tobii Race, un ponte WebSocket che
-avvia `tobii4c run` come processo figlio e usa la posa della testa come
-comando di gioco.
+Programmi che usano già il driver in questo modo:
+**[Kite](https://github.com/ablescia/Kite)**, una tastiera a sguardo per la
+comunicazione aumentativa e alternativa, con licenza AGPL-3.0 (legge l'UDP e
+lancia `calibrate`), e **tobii-ws** del progetto Tobii Race, un ponte
+WebSocket che avvia `tobii4c run` come processo figlio e usa la posa della
+testa come comando di gioco.
 
 ## Riferimento dei comandi
 
